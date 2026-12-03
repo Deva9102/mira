@@ -12,7 +12,7 @@ from embedding_cache import fetch_and_embed, read_pmid_file
 from feature_builder import build_feature_matrix
 from model_io import save_model
 from pu_bagging import train_pu_bagging
-from pu_spy_trainer import train_pu_spy
+from pu_spy import train_pu_spy
 from utils import (
     POSITIVE_EMBEDDINGS_CACHE,
     POSITIVE_PMIDS_FILE,
@@ -21,7 +21,6 @@ from utils import (
     UNLABELED_EMBEDDINGS_CACHE,
     UNLABELED_PMIDS_FILE,
 )
-
 
 # Embed the training lists, then train and save the chosen models.
 def main():
